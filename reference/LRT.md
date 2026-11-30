@@ -13,6 +13,9 @@ LRT(object, ...)
 
 # S3 method for class 'coxme'
 LRT(object, ..., type = c("integrated", "penalized"))
+
+# S3 method for class 'glm'
+LRT(object, ...)
 ```
 
 ## Arguments
@@ -37,7 +40,7 @@ Returns the likelihood ratio statistic as a `double`.
 
 ## Details
 
-Currently implemented for `"coxph"` and `"coxme"` objects.
+Currently implemented for `"coxph"`, `"coxme"` and `"glm"` objects.
 
 ## References
 
@@ -52,6 +55,7 @@ Models](https://cran.r-project.org/web/packages/coxme/vignettes/coxme.pdf).
 ## Examples
 
 ``` r
+## Using eortc data from package coxme, which must be installed to run example.
 if (require("coxme", quietly = TRUE)) {
     efit1 <- coxph(Surv(y, uncens) ~ trt, eortc)
     efit2 <- coxme(Surv(y, uncens) ~ trt + (1|center), eortc)

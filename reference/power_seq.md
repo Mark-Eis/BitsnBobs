@@ -91,7 +91,7 @@ as.list(pseq[[2]])
 #> [[2]]
 #> <quosure>
 #> expr: ^a + b
-#> env:  0x604fe6af0920
+#> env:  0x623d54b918b0
 #> 
 #> [[3]]
 #> seq_len(~3)

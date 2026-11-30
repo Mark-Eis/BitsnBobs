@@ -13,7 +13,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">BitsnBobs</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.0.9000</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -53,7 +53,10 @@
 <span><span class="fu">LRT</span><span class="op">(</span><span class="va">object</span>, <span class="va">...</span><span class="op">)</span></span>
 <span></span>
 <span><span class="co"># S3 method for class 'coxme'</span></span>
-<span><span class="fu">LRT</span><span class="op">(</span><span class="va">object</span>, <span class="va">...</span>, type <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"integrated"</span>, <span class="st">"penalized"</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
+<span><span class="fu">LRT</span><span class="op">(</span><span class="va">object</span>, <span class="va">...</span>, type <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"integrated"</span>, <span class="st">"penalized"</span><span class="op">)</span><span class="op">)</span></span>
+<span></span>
+<span><span class="co"># S3 method for class 'glm'</span></span>
+<span><span class="fu">LRT</span><span class="op">(</span><span class="va">object</span>, <span class="va">...</span><span class="op">)</span></span></code></pre></div>
     </div>
 
     <div class="section level2">
@@ -80,7 +83,7 @@ likelihood ratio test statistic, can be extracted.</p></dd>
     </div>
     <div class="section level2">
     <h2 id="details">Details<a class="anchor" aria-label="anchor" href="#details"></a></h2>
-    <p>Currently implemented for <code>"coxph"</code> and <code>"coxme"</code> objects.</p>
+    <p>Currently implemented for <code>"coxph"</code>, <code>"coxme"</code> and <code>"glm"</code> objects.</p>
     </div>
     <div class="section level2">
     <h2 id="references">References<a class="anchor" aria-label="anchor" href="#references"></a></h2>
@@ -94,7 +97,8 @@ Terry Therneau, 2024: Mixed Effects Cox Models</a>.</p>
 
     <div class="section level2">
     <h2 id="ref-examples">Examples<a class="anchor" aria-label="anchor" href="#ref-examples"></a></h2>
-    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="kw">if</span> <span class="op">(</span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">require</a></span><span class="op">(</span><span class="st">"coxme"</span>, quietly <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span><span class="op">)</span> <span class="op">{</span></span></span>
+    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="co">## Using eortc data from package coxme, which must be installed to run example.</span></span></span>
+<span class="r-in"><span><span class="kw">if</span> <span class="op">(</span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">require</a></span><span class="op">(</span><span class="st">"coxme"</span>, quietly <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span><span class="op">)</span> <span class="op">{</span></span></span>
 <span class="r-in"><span>    <span class="va">efit1</span> <span class="op">&lt;-</span> <span class="fu">coxph</span><span class="op">(</span><span class="fu">Surv</span><span class="op">(</span><span class="va">y</span>, <span class="va">uncens</span><span class="op">)</span> <span class="op">~</span> <span class="va">trt</span>, <span class="va">eortc</span><span class="op">)</span></span></span>
 <span class="r-in"><span>    <span class="va">efit2</span> <span class="op">&lt;-</span> <span class="fu">coxme</span><span class="op">(</span><span class="fu">Surv</span><span class="op">(</span><span class="va">y</span>, <span class="va">uncens</span><span class="op">)</span> <span class="op">~</span> <span class="va">trt</span> <span class="op">+</span> <span class="op">(</span><span class="fl">1</span><span class="op">|</span><span class="va">center</span><span class="op">)</span>, <span class="va">eortc</span><span class="op">)</span></span></span>
 <span class="r-in"><span>    </span></span>

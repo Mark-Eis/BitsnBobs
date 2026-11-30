@@ -393,18 +393,20 @@ methods(summary) |> print_all()
 #>  summary FALSE
 
 methods(class = "glm")
-#>  [1] add1           anova          coerce         confint        cooks.distance
-#>  [6] deviance       dfbetas        dffits         drop1          effects       
-#> [11] extractAIC     family         formula        influence      initialize    
-#> [16] logLik         model.frame    nobs           predict        print         
-#> [21] profile        residuals      rstandard      rstudent       show          
-#> [26] sigma          slotsFromS3    summary        vcov           weights       
+#>  [1] LRT            add1           anova          coerce         confint       
+#>  [6] cooks.distance deviance       dfbetas        dffits         drop1         
+#> [11] effects        extractAIC     family         formula        influence     
+#> [16] initialize     logLik         model.frame    nobs           predict       
+#> [21] print          profile        residuals      rstandard      rstudent      
+#> [26] show           sigma          slotsFromS3    summary        vcov          
+#> [31] weights       
 #> see '?methods' for accessing help and source code
 method_info(class = "glm")
 #> _____________
 #> S3 Methods: -
 #> 
 #>  Method                      Visible From                Generic        isS4 
+#>  LRT.glm                     FALSE   registered S3method LRT            FALSE
 #>  add1.glm                    FALSE   registered S3method add1           FALSE
 #>  anova.glm                   FALSE   registered S3method anova          FALSE
 #>  coerce,oldClass,S3-method    TRUE                       coerce          TRUE
@@ -440,6 +442,7 @@ method_info(class = "glm", .arrange_by = across(c(isS4, Method)))
 #> S3 Methods: -
 #> 
 #>  Method                      Visible From                Generic        isS4 
+#>  LRT.glm                     FALSE   registered S3method LRT            FALSE
 #>  add1.glm                    FALSE   registered S3method add1           FALSE
 #>  anova.glm                   FALSE   registered S3method anova          FALSE
 #>  confint.glm                 FALSE   registered S3method confint        FALSE
@@ -475,6 +478,7 @@ methods(class = "glm") |> print_all()
 #> S3 Methods: -
 #> 
 #>  Method                      Visible From                Generic        isS4 
+#>  LRT.glm                     FALSE   registered S3method LRT            FALSE
 #>  add1.glm                    FALSE   registered S3method add1           FALSE
 #>  anova.glm                   FALSE   registered S3method anova          FALSE
 #>  coerce,oldClass,S3-method    TRUE                       coerce          TRUE
@@ -510,6 +514,7 @@ methods(class = "glm") |> print_all(.arrange_by = across(c(isS4, Method)))
 #> S3 Methods: -
 #> 
 #>  Method                      Visible From                Generic        isS4 
+#>  LRT.glm                     FALSE   registered S3method LRT            FALSE
 #>  add1.glm                    FALSE   registered S3method add1           FALSE
 #>  anova.glm                   FALSE   registered S3method anova          FALSE
 #>  confint.glm                 FALSE   registered S3method confint        FALSE

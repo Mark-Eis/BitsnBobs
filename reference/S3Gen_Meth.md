@@ -292,6 +292,7 @@ s3_in_namespace(BitsnBobs)
 #>  sum_sec       degminsec      
 #>  LRT           coxme          
 #>  LRT           coxph          
+#>  LRT           glm            
 #>  as_coord      coord          
 #>  as_coord      numeric        
 #>  as_coord      waypoint       
@@ -345,6 +346,7 @@ s3_in_namespace(BitsnBobs)
 #>  sum_sec.degminsec                                                                                                   
 #>  LRT.coxme                                                                                                           
 #>  LRT.coxph                                                                                                           
+#>  LRT.glm                                                                                                             
 #>  as_coord.coord                                                                                                      
 #>  as_coord.numeric                                                                                                    
 #>  as_coord.waypoint                                                                                                   
@@ -423,6 +425,7 @@ s3_in_namespace(BitsnBobs, .arrange_by = across(Class:Generic))
 #>  as.double     degminsec      
 #>  LRT           coxme          
 #>  LRT           coxph          
+#>  LRT           glm            
 #>  as_coord      coord          
 #>  as.double     coord          
 #>  format        coord          
@@ -476,6 +479,7 @@ s3_in_namespace(BitsnBobs, .arrange_by = across(Class:Generic))
 #>  as.double.degminsec                                                                                                 
 #>  LRT.coxme                                                                                                           
 #>  LRT.coxph                                                                                                           
+#>  LRT.glm                                                                                                             
 #>  as_coord.coord                                                                                                      
 #>  as.double.coord                                                                                                     
 #>  format.coord                                                                                                        
