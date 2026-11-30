@@ -26,7 +26,7 @@ The **BitsnBobs R package** does this and that using functions: –
 `get_amortint()`, `get_amortval()`, `iterate()`, `j()`, `j2eff_rate()`, `known_s3generics()`,
 `kurt()`, `kurt.test()`, `kurtosis()`, `kurtosis.test()`, `kwd_cols()`,
 [`kwd_cols<-()`](https://mark-eis.github.io/BitsnBobs/reference/kwd_cols.html), `lf()`, 
-`lgl_cols()`, `list_lgl()`, `logit()`, `ls_all()`, `marker()`, `method_info()`,
+`lgl_cols()`, `list_lgl()`, `logit()`, `LRT()`, `ls_all()`, `marker()`, `method_info()`,
 `most_recent_fname()`, `nom_rate()`, `opt_bc()`, `phi_coef()`, `phi_coef.test()`, `power_seq()`,
 `print_all()`, `print_lf()`, `prob_from_logit()`, `read_rostido_csv()`, `recursive()`,
 `remplacer()`, `retriever()`, `revmat()`, `rm_objects()`, `rostido_fname()`, `s3_in_namespace()`,
