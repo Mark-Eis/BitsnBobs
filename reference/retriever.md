@@ -117,7 +117,7 @@ retrieve_starwars <- retriever(starwars, name)
 environment(retrieve_starwars)$data
 #> <quosure>
 #> expr: ^starwars
-#> env:  0x623d50d3e828
+#> env:  0x5bea7f88b2a0
 
 ## Retrieve selected columns for a row specified using the index
 retrieve_starwars("Luke Skywalker", ends_with("color"), homeworld)

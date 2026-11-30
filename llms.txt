@@ -60,6 +60,7 @@ The **BitsnBobs R package** does this and that using functions: –
 [`lgl_cols()`](https://mark-eis.github.io/BitsnBobs/reference/kwd_cols.md),
 [`list_lgl()`](https://mark-eis.github.io/BitsnBobs/reference/list_lgl.md),
 [`logit()`](https://mark-eis.github.io/BitsnBobs/reference/logit.md),
+[`LRT()`](https://mark-eis.github.io/BitsnBobs/reference/LRT.md),
 [`ls_all()`](https://mark-eis.github.io/BitsnBobs/reference/S3_Method_Debug.md),
 [`marker()`](https://mark-eis.github.io/BitsnBobs/reference/marker.md),
 [`method_info()`](https://mark-eis.github.io/BitsnBobs/reference/method_info.md),
