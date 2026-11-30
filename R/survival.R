@@ -14,7 +14,7 @@
 #' `LRT()` is a generic function for the likelihood ratio test statistic from a given object. 
 #'
 #' @details
-#' Currently implemented for `"coxph"` and `"coxme"` objects.
+#' Currently implemented for `"coxph"`, `"coxme"` and `"glm"` objects.
 #'
 #' @references
 #' \href{https://cran.r-project.org/web/packages/coxme/vignettes/coxme.pdf}{
@@ -83,3 +83,13 @@ LRT.coxme <- function(object, ..., type = c("integrated", "penalized"))
     )
     with(object, 2 * diff((loglik + c(0, 0, penalty))[idx]))
 }
+
+# ========================================
+#  Method for class "glm"
+#  S3method LRT.glm()
+#'
+#' @rdname LRT
+#' @export
+
+LRT.glm <- function(object, ...)
+    with(object, null.deviance - deviance)

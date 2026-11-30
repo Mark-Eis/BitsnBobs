@@ -4,6 +4,7 @@
 \alias{LRT}
 \alias{LRT.coxph}
 \alias{LRT.coxme}
+\alias{LRT.glm}
 \title{Likelihood ratio test statistic}
 \usage{
 LRT(object, ...)
@@ -11,6 +12,8 @@ LRT(object, ...)
 \method{LRT}{coxph}(object, ...)
 
 \method{LRT}{coxme}(object, ..., type = c("integrated", "penalized"))
+
+\method{LRT}{glm}(object, ...)
 }
 \arguments{
 \item{object}{any object from which a likelihood ratio test statistic, or a contribution to a
@@ -28,7 +31,7 @@ Returns the likelihood ratio statistic as a \code{double}.
 \code{LRT()} is a generic function for the likelihood ratio test statistic from a given object.
 }
 \details{
-Currently implemented for \code{"coxph"} and \code{"coxme"} objects.
+Currently implemented for \code{"coxph"}, \code{"coxme"} and \code{"glm"} objects.
 }
 \examples{
 ## Using eortc data from package coxme, which must be installed to run example.
