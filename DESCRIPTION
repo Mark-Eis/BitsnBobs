@@ -1,6 +1,6 @@
 Package: BitsnBobs
 Title: For General Bits and Bobs of Code
-Version: 0.1.0
+Version: 0.1.0.9000
 Date: 2026-11-30
 Authors@R: 
     person("Mark", "Eisler", , "Mark.Eisler@bristol.ac.uk", role = c("aut", "cre", "cph"),
